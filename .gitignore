@@ -1,0 +1,5 @@
+# Claude Code local tooling settings (machine-specific, not part of wezterm config)
+.claude/
+
+# macOS
+.DS_Store
